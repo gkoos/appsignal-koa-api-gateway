@@ -1,0 +1,20 @@
+{
+  "name": "koa-appsignal-demo",
+  "version": "1.0.0",
+  "description": "Koa API Gateway demo with AppSignal integration",
+  "main": "app.js",
+  "scripts": {
+    "start": "node --require ./appsignal.cjs index.js",
+    "start:docker": "docker-compose up"
+  },
+  "dependencies": {
+    "@appsignal/nodejs": "^3.7.3",
+    "@koa/router": "^14.0.0",
+    "dotenv": "^17.2.3",
+    "koa": "^2.16.3",
+    "koa-router": "^14.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
